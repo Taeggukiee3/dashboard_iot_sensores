@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Sensor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1> Monitoreo de Sistemas Embebidos</h1>
+            <p>Estado del sistema en tiempo real | <span id="status" class="status-ok">🟢 Conectado</span></p>
+        </header>
+
+        <div class="grid-sensores">
+            <div class="card" id="card-temp">
+                <h2> Temperatura CPU</h2>
+                <div class="valor"><span id="val-temp">0</span> °C</div>
+                <div class="barra-fondo"><div class="barra-fill" id="bar-temp"></div></div>
+                <p class="alerta" id="alerta-temp"></p>
+            </div>
+
+            <div class="card" id="card-hum">
+                <h2> Humedad Relativa</h2>
+                <div class="valor"><span id="val-hum">0</span> %</div>
+                <div class="barra-fondo"><div class="barra-fill" id="bar-hum" style="background-color: #00bcd4;"></div></div>
+            </div>
+
+            <div class="card" id="card-volt">
+                <h2> Voltaje de Entrada</h2>
+                <div class="valor"><span id="val-volt">0.00</span> V</div>
+                <div class="barra-fondo"><div class="barra-fill" id="bar-volt" style="background-color: #ffc107;"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
